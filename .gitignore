@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+.claude/scheduled_tasks.lock
+
+# Separate standalone project — deployed on its own, not part of this repo
+infiltration/
